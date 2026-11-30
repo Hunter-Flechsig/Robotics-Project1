@@ -152,6 +152,6 @@ The report contains the methodology, figures, and discussion of the physical tri
 
 Arizona State University  
 RAS 545: Robotics Systems I  
-Fall 2025
+Spring 2026
 
 Individual project.
